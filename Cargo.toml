@@ -1,0 +1,12 @@
+[package]
+name = "format_bug_msg"
+version = "0.1.0"
+authors = ["Your Name <youremail@example.com>"]
+edition = "2021"
+
+[dependencies]
+tauri = { version = "2.2.5" }
+
+[target.x86_64-pc-windows-gnu]
+linker = "C:\\Users\\dagu\\scoop\\apps\\llvm\\current\\bin\\lld.exe"
+rustflags = ["-C", "link-arg=-fuse-ld=lld"]
